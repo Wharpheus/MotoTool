@@ -502,6 +502,7 @@
     <None Include="Resources\home.png" />
   </ItemGroup>
   <ItemGroup>
+    <PackageReference Include="log4net" Version="3.3.0" />
     <None Include="Resources\apps.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
